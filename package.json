@@ -1,0 +1,15 @@
+{
+  "name": "qa-automation-assignment",
+  "version": "1.0.0",
+  "description": "QA Automation Assignment — DemoQA UI + ReqRes API using Playwright + JavaScript",
+  "scripts": {
+    "test": "npx playwright test",
+    "test:ui": "npx playwright test tests/ui/",
+    "test:api": "npx playwright test tests/api/",
+    "test:headed": "npx playwright test --headed",
+    "test:report": "npx playwright show-report"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.43.1"
+  }
+}

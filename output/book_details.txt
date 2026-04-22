@@ -1,0 +1,8 @@
+============================================================
+BOOK DETAILS — extracted by automated test
+============================================================
+Title     : Learning JavaScript Design Patterns
+Author    : Addy Osmani
+Publisher : O'Reilly Media
+============================================================
+Captured at: 2026-04-22T16:49:23.717Z
